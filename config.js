@@ -1,8 +1,11 @@
 /**
  * Configuración pública del sitio.
  *
+ * Publicación: ver DEPLOY-FIREBASE.md (firebase.json ya está en el repo).
+ *
  * EmailJS (dashboard):
- * 1. Restrict Allowed Origins a tu dominio (ej. https://arthyllery.github.io)
+ * 1. Allowed Origins: cada URL del sitio (ej. https://prestart-app.web.app,
+ *    https://arthyllery.github.io, https://app.pre-start.workers.dev)
  * 2. En la plantilla → Settings → Enable reCAPTCHA V2
  * 3. Pega ahí el Secret Key de reCAPTCHA (nunca en este archivo)
  *
@@ -12,6 +15,10 @@
  * "app-release.apk.sha256" con el hash para mostrarlo en la página.
  */
 window.PRESTART_CONFIG = {
+  site: {
+    /** URL pública principal; debe coincidir con og:canonical en index.html si es tu dominio principal */
+    url: "https://getprestart.web.app"
+  },
   emailjs: {
     publicKey: "Mo5mdNAPA2z3udcOv",
     serviceId: "service_m13t7ci",
