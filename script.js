@@ -41,20 +41,23 @@
   }
 
   function loadAnalytics() {
-    if (window.__prestartGaLoaded) return;
-    window.__prestartGaLoaded = true;
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      window.dataLayer.push(arguments);
-    }
-    window.gtag = gtag;
-    gtag("js", new Date());
-    gtag("config", "G-JVYCHC8SY2", { anonymize_ip: true });
+    if (window.__prestartGtmLoaded) return;
+    var gtmId = (cfg.gtm && cfg.gtm.containerId) ? cfg.gtm.containerId : "";
+    if (!gtmId) return;
 
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=G-JVYCHC8SY2";
-    document.head.appendChild(s);
+    window.__prestartGtmLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+
+    var firstScript = document.getElementsByTagName("script")[0];
+    var gtmScript = document.createElement("script");
+    gtmScript.async = true;
+    gtmScript.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(gtmId);
+    if (firstScript && firstScript.parentNode) {
+      firstScript.parentNode.insertBefore(gtmScript, firstScript);
+    } else {
+      document.head.appendChild(gtmScript);
+    }
   }
 
   function initConsent() {

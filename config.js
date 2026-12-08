@@ -19,6 +19,10 @@ window.PRESTART_CONFIG = {
     /** URL pública principal; debe coincidir con og:canonical en index.html si es tu dominio principal */
     url: "https://getprestart.web.app"
   },
+  /** Google Tag Manager; GA4 se configura dentro del contenedor en tagmanager.google.com */
+  gtm: {
+    containerId: "GTM-KVP7T5ZB"
+  },
   emailjs: {
     publicKey: "Mo5mdNAPA2z3udcOv",
     serviceId: "service_m13t7ci",

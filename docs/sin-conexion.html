@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/docs/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#fcfcfc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)" />
+  <title>Sin conexión — Guía Pre Start</title>
+  <meta name="description" content="Guía de Pre Start: Sin conexión." />
+  <link rel="shortcut icon" href="/favicon (4).ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=5" />
+  <link rel="stylesheet" href="/docs/docs.css?v=7" />
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("prestart_theme");
+        if (theme === "dark" || theme === "light") {
+          document.documentElement.setAttribute("data-theme", theme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="docs-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="PreStart inicio">PreStart</a>
+      <div class="header-actions">
+        <a class="header-back" href="/">Inicio</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5,14.0784C20.3003,14.7189 18.9301,15.0821 17.4751,15.0821C12.7491,15.0821 8.91792,11.2509 8.91792,6.52485C8.91792,5.06986 9.28105,3.69968 9.92163,2.5C5.66765,3.49698 2.5,7.31513 2.5,11.8731C2.5,17.1899 6.8101,21.5 12.1269,21.5C16.6849,21.5 20.503,18.3324 21.5,14.0784Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M17,12C17,14.7614 14.7614,17 12,17C9.23858,17 7,14.7614 7,12C7,9.23858 9.23858,7 12,7C14.7614,7 17,9.23858 17,12Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12,2V3.5M12,20.5V22M19.0708,19.0713L18.0101,18.0106M5.98926,5.98926L4.9286,4.9286M22,12H20.5M3.5,12H2M19.0713,4.92871L18.0106,5.98937M5.98975,18.0107L4.92909,19.0714" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-top">
+    <a href="/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg> Volver a la página</a>
+  </div>
+
+  <div class="docs-shell">
+    <aside class="docs-nav" aria-label="Secciones de la guía">
+      <div class="docs-nav-card">
+        <p class="docs-nav-title">Índice</p>
+        <ol class="docs-nav-list">
+          <li><a href="index.html" class="docs-nav-link"><span class="docs-nav-num">00</span><span>Introducción</span></a></li>
+          <li><a href="que-es.html" class="docs-nav-link"><span class="docs-nav-num">01</span><span>Qué es Pre Start</span></a></li>
+          <li><a href="abrir.html" class="docs-nav-link"><span class="docs-nav-num">02</span><span>Abrir la app</span></a></li>
+          <li><a href="inicio.html" class="docs-nav-link"><span class="docs-nav-num">03</span><span>Inicio</span></a></li>
+          <li><a href="widget.html" class="docs-nav-link"><span class="docs-nav-num">04</span><span>Añadir el widget</span></a></li>
+          <li><a href="fondos.html" class="docs-nav-link"><span class="docs-nav-num">05</span><span>Fondos</span></a></li>
+          <li><a href="calendario.html" class="docs-nav-link"><span class="docs-nav-num">06</span><span>Calendario</span></a></li>
+          <li><a href="detalle.html" class="docs-nav-link"><span class="docs-nav-num">07</span><span>Detalle de una carrera</span></a></li>
+          <li><a href="comunidad.html" class="docs-nav-link"><span class="docs-nav-num">08</span><span>Comunidad</span></a></li>
+          <li><a href="clasificacion.html" class="docs-nav-link"><span class="docs-nav-num">09</span><span>Clasificación</span></a></li>
+          <li><a href="idioma.html" class="docs-nav-link"><span class="docs-nav-num">10</span><span>Idioma y tema</span></a></li>
+          <li><a href="notificaciones.html" class="docs-nav-link"><span class="docs-nav-num">11</span><span>Notificaciones</span></a></li>
+          <li><a href="sin-conexion.html" class="docs-nav-link is-active"><span class="docs-nav-num">12</span><span>Sin conexión</span></a></li>
+        </ol>
+      </div>
+    </aside>
+    <article class="docs-content">
+      <header class="docs-page-head">
+        <p class="docs-eyebrow">Documentación · 12 de 12</p>
+        <h1>Sin conexión</h1>
+      </header>
+      <details class="docs-menu">
+        <summary><span>En esta guía</span><svg class="docs-menu-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <nav>
+          <a href="index.html">Introducción</a>
+          <a href="que-es.html">Qué es Pre Start</a>
+          <a href="abrir.html">Abrir la app</a>
+          <a href="inicio.html">Inicio</a>
+          <a href="widget.html">Añadir el widget</a>
+          <a href="fondos.html">Fondos</a>
+          <a href="calendario.html">Calendario</a>
+          <a href="detalle.html">Detalle de una carrera</a>
+          <a href="comunidad.html">Comunidad</a>
+          <a href="clasificacion.html">Clasificación</a>
+          <a href="idioma.html">Idioma y tema</a>
+          <a href="notificaciones.html">Notificaciones</a>
+          <a href="sin-conexion.html" class="is-active">Sin conexión</a>
+        </nav>
+      </details>
+      <section class="docs-section">
+<p>Si no hay red, una franja dice: «Sin señal en pits — modo sin conexión». La app sigue mostrando el último calendario, los fondos y la clasificación que haya guardado.</p>
+        <div class="shots">
+          <figure>
+            <img src="/docs/capturas/19-sin-conexion.jpg?v=2" alt="Aviso de modo sin conexión" width="640" height="1138" loading="lazy" />
+            <figcaption>Sin señal en pits.</figcaption>
+          </figure>
+        </div>
+        <p>Si hay red pero un dato no se pudo refrescar:</p>
+        <ul>
+          <li>Calendario: «Caos en pits. Mostramos el calendario de respaldo.»</li>
+          <li>Fondos: «Los fondos están en el garaje. No pudimos sincronizar.»</li>
+          <li>Clasificación: «La FIA no mandó la clasificación. Desliza hacia abajo para reintentar.»</li>
+        </ul>
+        <p>Si la versión instalada queda por debajo de la mínima, la app no entra a Inicio. Muestra <strong>Pre Start</strong>, <strong>NUEVA VERSIÓN</strong>, un mensaje y el botón <strong>ACTUALIZAR AHORA</strong>. Esa pantalla solo aparece cuando la versión mínima remota es mayor que la instalada.</p>
+      </section>
+      <nav class="docs-pager" aria-label="Páginas de la guía">
+        <a class="docs-pager__link docs-pager__link--prev" href="notificaciones.html">
+        <span class="docs-pager__icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></span>
+        <span class="docs-pager__text">
+          <span class="docs-pager__label">Anterior</span>
+          <strong>Notificaciones</strong>
+        </span>
+      </a>
+        
+      </nav>
+    </article>
+  </div>
+
+  <script src="/script.js" defer></script>
+  <script src="/docs/docs-nav.js" defer></script>
+</body>
+</html>
