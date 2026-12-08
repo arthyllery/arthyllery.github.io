@@ -129,27 +129,29 @@
       <section id="widget">
         <h2>Añadir el widget</h2>
         <p>El widget se llama Pre Start. En el sistema se describe como «¡Contador para la siguiente carrera!».</p>
-        <p>Al pulsar <strong>AÑADIR WIDGET</strong>:</p>
-        <ul>
-          <li>Si el teléfono permite fijar widgets, Android muestra su propia ventana para colocarlo.</li>
-          <li>Si no, la app abre un diálogo <strong>AÑADIR WIDGET</strong> con este texto: «Sigue estos pasos para agregar el widget F1 a tu pantalla principal:»
-            <ol>
-              <li>Mantén presionada la pantalla principal</li>
-              <li>Toca la opción «Widgets»</li>
-              <li>Busca «Pre Start» y mantenlo presionado</li>
-              <li>Arrástralo al lugar que prefieras</li>
-            </ol>
-          </li>
-        </ul>
-        <p>El botón del diálogo es <strong>ENTENDIDO</strong>.</p>
+        <div class="docs-block">
+          <h3>Si el teléfono lo permite</h3>
+          <p>Android muestra su propia ventana para colocar el widget.</p>
+        </div>
+        <div class="docs-block">
+          <h3>Si no, la app explica los pasos</h3>
+          <p>Abre un diálogo <strong>AÑADIR WIDGET</strong>: «Sigue estos pasos para agregar el widget F1 a tu pantalla principal:»</p>
+          <ol>
+            <li>Mantén presionada la pantalla principal</li>
+            <li>Toca la opción «Widgets»</li>
+            <li>Busca «Pre Start» y mantenlo presionado</li>
+            <li>Arrástralo al lugar que prefieras</li>
+          </ol>
+          <p>El botón del diálogo es <strong>ENTENDIDO</strong>.</p>
+        </div>
         <p class="docs-note">Ese diálogo no tiene captura: en el teléfono de estas fotos el sistema sí permite fijar el widget, así que ese diálogo no llega a abrirse. Las ventanas del sistema salen en el idioma del teléfono. En estas fotos el teléfono está en inglés y la app en español.</p>
         <div class="shots">
           <figure>
-            <img src="/docs/capturas/11-anadir-widget.jpg?v=2" alt="Ventana del sistema para colocar el widget" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/11-anadir-widget.jpg?v=3" alt="Ventana del sistema para colocar el widget" width="640" height="1138" loading="lazy" />
             <figcaption>Ventana del sistema. El texto de la app es «¡Contador para la siguiente carrera!».</figcaption>
           </figure>
           <figure>
-            <img src="/docs/capturas/12-widget-escritorio.jpg?v=2" alt="Widget de Pre Start en la pantalla de inicio" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/12-widget-escritorio.jpg?v=3" alt="Widget de Pre Start en la pantalla de inicio" width="640" height="1138" loading="lazy" />
             <figcaption>El widget ya en la pantalla de inicio.</figcaption>
           </figure>
         </div>
@@ -211,29 +213,33 @@
         <h2>Detalle de una carrera</h2>
         <p>Se abre al tocar una carrera del calendario y se cierra con <strong>CERRAR</strong>. En las fotos es el GP de Australia, como ejemplo de la ventana.</p>
         <p>Arriba dice <strong>GP de</strong> y el nombre. Hay dos pestañas: <strong>Horarios</strong> y <strong>Circuito</strong>.</p>
+        <div class="docs-block">
         <h3>Horarios</h3>
         <ul>
           <li>La hora grande es la de <strong>CARRERA</strong>, con el día de la semana, el día y el mes.</li>
           <li>El resto de sesiones va agrupado por día: Libres 1, Libres 2, Libres 3, Qualy Sprint, Sprint y Clasificación. Solo aparecen las que traiga esa carrera.</li>
           <li>El interruptor <strong>Tu hora</strong> / <strong>Circuito</strong> cambia la zona. Debajo se aclara «Hora local de tu dispositivo» o «Hora local del circuito». La elección se guarda.</li>
         </ul>
+        </div>
+        <div class="docs-block">
         <h3>Circuito</h3>
         <ul>
           <li>Mapa del trazado, nombre oficial, longitud (km), vueltas, distancia de carrera (km) y año del primer GP.</li>
           <li>Si no hay ficha: «Aún no hay info de este circuito.»</li>
           <li>Si el mapa no carga: «El mapa del circuito se fue a boxes.»</li>
         </ul>
+        </div>
         <div class="shots">
           <figure>
-            <img src="/docs/capturas/13-detalle-horarios.jpg?v=2" alt="Horarios de la carrera en tu hora" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/13-detalle-horarios.jpg?v=3" alt="Horarios de la carrera en tu hora" width="640" height="1138" loading="lazy" />
             <figcaption>Horarios en Tu hora.</figcaption>
           </figure>
           <figure>
-            <img src="/docs/capturas/14-detalle-hora-circuito.jpg?v=2" alt="Horarios en la hora del circuito" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/14-detalle-hora-circuito.jpg?v=3" alt="Horarios en la hora del circuito" width="640" height="1138" loading="lazy" />
             <figcaption>La misma carrera en hora del circuito.</figcaption>
           </figure>
           <figure>
-            <img src="/docs/capturas/15-detalle-circuito.jpg?v=2" alt="Mapa y ficha del circuito" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/15-detalle-circuito.jpg?v=3" alt="Mapa y ficha del circuito" width="640" height="1138" loading="lazy" />
             <figcaption>Mapa y ficha del circuito.</figcaption>
           </figure>
         </div>
@@ -242,17 +248,24 @@
       <section id="comunidad">
         <h2>Comunidad</h2>
         <p>Está al final de Inicio, bajo el título <strong>COMUNIDAD</strong>.</p>
-        <ul>
-          <li><strong>Apoya el desarrollo.</strong> «Si Pre Start te gusta, una donación ayuda a seguir creando fondos y mejoras.» El botón <strong>DONAR CON PAYPAL</strong> abre una página externa.</li>
-          <li><strong>¿Quieres crear un fondo?</strong> «Manda tu diseño y puede aparecer en la app para todos los fans.» El enlace <strong>ENVIAR MI FONDO</strong> abre un formulario externo.</li>
-          <li><strong>Enviar comentarios.</strong> «Cuéntanos ideas, bugs o lo que quieras mejorar.» El enlace <strong>ESCRIBIR FEEDBACK</strong> abre un formulario dentro de la app.</li>
-        </ul>
-        <p>El formulario pide nombre y mensaje. El botón <strong>ENVIAR</strong> sigue desactivado hasta que ambos tengan texto. El correo es opcional. Hay una casilla <strong>Respuesta anónima</strong>: al marcarla se oculta el correo y aparece la nota «Es importante poner tu correo para poder darte una mejor respuesta.» Mientras sale, el botón dice «Enviando…».</p>
-        <ul>
-          <li>Si llega: «¡Gracias! Tu mensaje ya llegó.»</li>
-          <li>Si falla: «El mensaje se quedó en boxes. Revisa tu conexión e intenta de nuevo.»</li>
-          <li>Un correo con formato inválido muestra «Email inválido».</li>
-        </ul>
+        <div class="docs-block">
+          <h3>Apoya el desarrollo</h3>
+          <p>«Si Pre Start te gusta, una donación ayuda a seguir creando fondos y mejoras.» El botón <strong>DONAR CON PAYPAL</strong> abre una página externa.</p>
+        </div>
+        <div class="docs-block">
+          <h3>¿Quieres crear un fondo?</h3>
+          <p>«Manda tu diseño y puede aparecer en la app para todos los fans.» El enlace <strong>ENVIAR MI FONDO</strong> abre un formulario externo.</p>
+        </div>
+        <div class="docs-block">
+          <h3>Enviar comentarios</h3>
+          <p>«Cuéntanos ideas, bugs o lo que quieras mejorar.» El enlace <strong>ESCRIBIR FEEDBACK</strong> abre un formulario dentro de la app.</p>
+          <p>Pide nombre y mensaje. El botón <strong>ENVIAR</strong> sigue desactivado hasta que ambos tengan texto. El correo es opcional. Hay una casilla <strong>Respuesta anónima</strong>: al marcarla se oculta el correo y aparece la nota «Es importante poner tu correo para poder darte una mejor respuesta.» Mientras sale, el botón dice «Enviando…».</p>
+          <ul>
+            <li>Si llega: «¡Gracias! Tu mensaje ya llegó.»</li>
+            <li>Si falla: «El mensaje se quedó en boxes. Revisa tu conexión e intenta de nuevo.»</li>
+            <li>Un correo con formato inválido muestra «Email inválido».</li>
+          </ul>
+        </div>
         <p>Debajo está <strong>SÍGUENOS</strong>, con la cuenta <strong>@arthyllery</strong> y los botones de Instagram y Threads.</p>
         <div class="shots">
           <figure>
@@ -260,11 +273,11 @@
             <figcaption>Comunidad, con Escribir feedback.</figcaption>
           </figure>
           <figure>
-            <img src="/docs/capturas/16-feedback.jpg?v=2" alt="Formulario de feedback vacío" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/16-feedback.jpg?v=3" alt="Formulario de feedback vacío" width="640" height="1138" loading="lazy" />
             <figcaption>Formulario vacío. Enviar está desactivado.</figcaption>
           </figure>
           <figure>
-            <img src="/docs/capturas/17-feedback-anonimo.jpg?v=2" alt="Feedback con respuesta anónima" width="640" height="1138" loading="lazy" />
+            <img src="/docs/capturas/17-feedback-anonimo.jpg?v=3" alt="Feedback con respuesta anónima" width="640" height="1138" loading="lazy" />
             <figcaption>Casilla de respuesta anónima marcada.</figcaption>
           </figure>
         </div>

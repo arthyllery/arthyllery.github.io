@@ -357,10 +357,25 @@
 }
 
 .docs-content h3 {
-  margin: 22px 0 8px;
+  margin: 0 0 8px;
   font-family: var(--font-heading);
-  font-size: 17px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.docs-block {
+  margin: 14px 0;
+  padding: 16px 16px 6px;
+  border-radius: 20px;
+  background: var(--surface-soft);
+}
+
+.docs-block p:last-child,
+.docs-block ul:last-child,
+.docs-block ol:last-child {
+  margin-bottom: 10px;
 }
 
 .docs-content p,
@@ -446,7 +461,7 @@
 
 .shots figure {
   margin: 0;
-  width: min(100%, 240px);
+  width: min(100%, 280px);
 }
 
 .shots img {

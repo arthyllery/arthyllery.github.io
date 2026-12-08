@@ -148,7 +148,7 @@ def page_shell(title: str, current_file: str, body_article: str, idx: int) -> st
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=5" />
-  <link rel="stylesheet" href="/docs/docs.css?v=7" />
+  <link rel="stylesheet" href="/docs/docs.css?v=8" />
   <script>
     (function () {{
       try {{
